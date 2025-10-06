@@ -1,5 +1,10 @@
 # Roberto Hover
 
+Projeto criado no bootcamp sobre robótica em parceria com o AKCIT (https://akcit.ufg.br/) e a Synkar (https://synkar.com/)
+No espaço de duas semanas, fomos apresentados ao ambiente ROS, Docker e como o robô atua. Para tal, elaboramos um código 
+para o robô de resgate, que busca identificar um objeto de cor verde, ao achá-lo emite um som e então com o uso de odometria retorna a
+posição de origem.
+
 ## Configuração de Rede
 O robô se conecta ao computador via cabo ethernet, que envia comandos a todas as partes do robô através do gateway,
 pelo protocolo ROS Serial. No entanto, o robo procura o servidor do ROS Serial em um IP específico, então é 
